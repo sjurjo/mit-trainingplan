@@ -1,0 +1,18 @@
+---
+title: "Treningsplanlegging"
+author: 
+  - name: Sjur Fortun Øfsteng
+    email: 
+    orcid: 
+#date: 
+biblio-style: apalike
+description: Denne læringsmodulen gir deg en innføring i hvordan du legger opp din treningsplanlegging
+fontsize: 11pt
+github-repo: sjurjo/mit-trainingplan
+#cover-image: resources/marsj.jpg
+#bibliography: 
+---
+
+# Introduksjon
+
+Her kommer det en side om teori omkring treningsplanlegging

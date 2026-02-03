@@ -1,0 +1,13 @@
+project:
+  type: book
+  title: "tr-plan"
+  
+book:
+  title: "Treningsplanlegging"
+  author: "Sjur Fortun Øfsteng"
+  date: "last-modified"
+  search: true
+  repo-url: https://github.com/sjurjo/mit-trainingplan
+  repo-branch: master
+  chapters:
+  - index.qmd
